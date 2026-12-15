@@ -1,7 +1,7 @@
 // ==========================================
 // 1. BASIC CONFIGURATION
 // ==========================================
-const GEMINI_MODEL = 'gemma-3-27b-it';
+const GEMINI_MODEL = 'gemini-flash-latest';
 
 let watchlist = [];
 let currentModalmovie = null;
