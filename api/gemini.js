@@ -1,7 +1,7 @@
 export default async function handler(req, res) {
   const API_KEY = process.env.GEMINI_KEY;
   const { prompt, model } = req.body;
-  const MODEL = model || "gemma-3-27b-it"; // now actually configurable
+  const MODEL = model || "gemma-4-26b-a4b-it"; // now actually configurable
 
   try {
     const response = await fetch(
